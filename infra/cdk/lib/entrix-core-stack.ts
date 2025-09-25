@@ -17,9 +17,8 @@ import * as cloudwatch from 'aws-cdk-lib/aws-cloudwatch';
 export class EntrixCoreStack extends cdk.Stack {
   constructor(scope: Construct, id: string, props?: cdk.StackProps) {
     super(scope, id, props);
-
-    const resultsBucket = new s3.Bucket(this, 'OrderResultsBucket', {
-      bucketName: 'order-results',
+    // S3 bucket for results
+    const resultsBucket = new s3.Bucket(this, 'OrderResultsBucket', {  
       encryption: s3.BucketEncryption.S3_MANAGED,
       blockPublicAccess: s3.BlockPublicAccess.BLOCK_ALL,
       enforceSSL: true,

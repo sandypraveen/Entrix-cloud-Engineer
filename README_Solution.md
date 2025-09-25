@@ -93,7 +93,7 @@ README.md                               # (this file)
 ```bash
 export AWS_REGION=eu-west-1
 export CDK_NEW_BOOTSTRAP=1
-npx cdk bootstrap aws://<AWS Account>/eu-west-1   --cloudformation-execution-policies arn:aws:iam::aws:policy/AdministratorAccess
+npx cdk bootstrap aws://079036477129/eu-west-1   --cloudformation-execution-policies arn:aws:iam::aws:policy/AdministratorAccess
 ```
 This creates the **CDKToolkit** stack and the required assets bucket
 `cdk-hnb659fds-assets-<AWS Account>-eu-west-1`.
